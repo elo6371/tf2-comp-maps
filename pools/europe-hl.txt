@@ -1,0 +1,7 @@
+# 欧洲 Europe - ETF2L Highlander
+# Highlander Season 37 (Winter 2027): https://etf2l.org/highlander-season-37-home-page/
+pl_vigil_rc10
+cp_steel_f12
+pl_upward_f12
+koth_ashville_final2
+# 注：S37 还有 3 张待定（TBD）；S33-S36 常见 pl_upward_f12, pl_vigil_rc10, cp_steel_f12, koth_product_final, koth_ashville_final1/2

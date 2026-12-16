@@ -1,0 +1,21 @@
+# 北美 North America - RGL NA Sixes
+# Season 21 (2026): https://rgl.gg/ (API: https://rglgg-api.fly.dev/v0/seasons/199)
+cp_granary_pro_rc17a3
+cp_gullywash_f9
+cp_metalworks_f7
+cp_passage_b1a
+cp_process_f12
+cp_snakewater_final1
+cp_subbase_b3a
+cp_sultry_b8a
+cp_sunshine
+koth_bagel_rc13
+koth_product_final
+
+# Season 20 (2026): https://rglgg-api.fly.dev/v0/seasons/192
+# 其中 cp_passage_a14b, koth_bagel_rc12
+# Season 19 (2025): https://rglgg-api.fly.dev/v0/seasons/165
+cp_reckoner
+koth_bagel_rc11
+koth_clearcut_b18
+# 较早赛季出现: cp_granary_pro_rc8, cp_metalworks_f5, koth_bagel_rc10

@@ -1,0 +1,12 @@
+# 亚洲 Asia - AsiaFortress
+# 来源: https://asiafortress.com/index.php?/forums/topic/5903-asiafortress-cup-18-key-dates-and-map-pool/
+# AsiaFortress Cup 18 (2021，最近一届) 地图池：
+cp_process_f7
+cp_gullywash_f3
+cp_snakewater_final1
+cp_sunshine
+cp_reckoner_rc6
+koth_product_rcx
+koth_clearcut_b15d
+# 注：AsiaFortress 近年无新赛季，亚洲玩家/亚太服务器目前普遍沿用 ozfortress 与 RGL 的现行版本，
+# 例如 cp_process_f12、cp_gullywash_f9、cp_reckoner、koth_product_final、koth_clearcut_b18。

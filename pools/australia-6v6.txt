@@ -1,0 +1,17 @@
+# 澳洲 Australia - ozfortress Sixes
+# Season 47 (2026): https://ozfortress.com/leagues/95
+koth_bagel_rc12
+koth_clearcut_b18
+koth_product_final
+cp_granary_pro_rc17a3
+cp_gullywash_f9
+cp_metalworks_f7
+cp_process_f12
+cp_snakewater_final1
+cp_sunshine
+
+# Season 46 (2026): https://ozfortress.com/leagues/93
+cp_sultry_b8a
+cp_reckoner
+# 更早赛季: koth_bagel_rc10/rc11, koth_clearcut_b16a/b17, cp_metalworks_f5, cp_granary_pro_rc16f
+# 历史: https://docs.ozfortress.com/info/map_history

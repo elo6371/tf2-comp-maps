@@ -1,0 +1,14 @@
+# 澳洲 Australia - ozfortress Highlander
+# Season 14 (2026): https://ozfortress.com/leagues/94
+pl_swiftwater_final1
+koth_ashville_final1
+pl_vigil_rc10
+koth_product_final
+pl_upward_f12
+koth_proot_b6c-alt2
+koth_cascade_rc1a
+cp_steel_f12
+
+# Season 13 (2026): https://ozfortress.com/leagues/92
+koth_warmtic_f10
+pl_borneo_f2

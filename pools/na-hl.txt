@@ -1,0 +1,17 @@
+# 北美 North America - RGL NA Highlander
+# Season 25 (2026): https://rglgg-api.fly.dev/v0/seasons/198
+cp_steel_f12
+koth_ashville_final2
+koth_product_final
+koth_proot_b5b
+pl_eruption_b16c
+pl_swiftwater_final1
+pl_upward_f12
+pl_vigil_rc10
+
+# Season 24 (2026): https://rglgg-api.fly.dev/v0/seasons/193
+koth_cascade_rc1a
+koth_lakeside_f5
+pl_badwater_pro_v12
+
+# 较早赛季出现: koth_ashville_final1, cp_nidal_b7, koth_lakeside_final

@@ -1,0 +1,537 @@
+{
+  "generated": "2026-12-16",
+  "description": "TF2 competitive map collection: 6v6 and Highlander maps used by Asia / Europe / North America / Australia leagues in recent seasons",
+  "sources": {
+    "download": [
+      "https://dl.serveme.tf/maps/",
+      "https://fastdl.serveme.tf/maps/"
+    ],
+    "pools": {
+      "etf2l": "https://etf2l.org/6v6/ ; https://etf2l.org/6v6-season-53-home-page/ ; https://etf2l.org/highlander-season-37-home-page/ ; https://etf2l.org/etf2l/archives/",
+      "rgl": "https://rgl.gg/ (API https://rglgg-api.fly.dev/v0/seasons/<id>)",
+      "ozfortress": "https://ozfortress.com/leagues/95 (S47), /93 (S46), /94 (HL S14), /92 (HL S13) ; https://docs.ozfortress.com/info/map_history",
+      "asiafortress": "https://asiafortress.com/index.php?/forums/topic/5903-asiafortress-cup-18-key-dates-and-map-pool/"
+    }
+  },
+  "maps": [
+    {
+      "name": "cp_granary_pro_rc17a3",
+      "file": "maps/cp_granary_pro_rc17a3.bsp",
+      "mode": "5cp",
+      "bytes": 23654458,
+      "sha256": "9727d805471e1e43ff5bf34d54fb87c3d4d365cc46b56d5c24f5fdde148ca1ea",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress 常用 5CP"
+    },
+    {
+      "name": "cp_granary_pro_rc8",
+      "file": "legacy/cp_granary_pro_rc8.bsp",
+      "mode": "5cp",
+      "bytes": 48651296,
+      "sha256": "0bd68eadbac131aae1355187a2ff14328f3675f6169acfb0afec00f4cda4e107",
+      "tier": "legacy",
+      "note": "RGL 6s 较早赛季使用的旧版本 5CP（现用 rc17a3）"
+    },
+    {
+      "name": "cp_gullywash_f3",
+      "file": "legacy/cp_gullywash_f3.bsp",
+      "mode": "5cp",
+      "bytes": 38912080,
+      "sha256": "8c7b6d1de720e7450c12d3442ae888d53250bf1cd3721b7abf95ec0f51f76375",
+      "tier": "legacy",
+      "note": "AsiaFortress Cup 18 使用的旧版本 5CP（ETF2L/RGL 已用 cp_gullywash_f9）"
+    },
+    {
+      "name": "cp_gullywash_f9",
+      "file": "maps/cp_gullywash_f9.bsp",
+      "mode": "5cp",
+      "bytes": 13231135,
+      "sha256": "0606906c809756e3f40a116b66d222ed929073f636f9c3b1b2c5dbbf9cbc9a5b",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress 常驻 5CP"
+    },
+    {
+      "name": "cp_metalworks_f5",
+      "file": "legacy/cp_metalworks_f5.bsp",
+      "mode": "5cp",
+      "bytes": 19662300,
+      "sha256": "a8757d57f3408f24f551af4daa0f5157fba1f342b51d8b3fab89b9109c99e2cc",
+      "tier": "legacy",
+      "note": "ETF2L 6v6 / RGL 6s 较早赛季使用的旧版本 5CP（现用 f7）"
+    },
+    {
+      "name": "cp_metalworks_f7",
+      "file": "maps/cp_metalworks_f7.bsp",
+      "mode": "5cp",
+      "bytes": 19604528,
+      "sha256": "6238103ec321666efb5ec1080e9b6b10dd8f420937f06f86f78e054601ab9db7",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress 常用 5CP"
+    },
+    {
+      "name": "cp_nidal_b7",
+      "file": "maps/cp_nidal_b7.bsp",
+      "mode": "5cp",
+      "bytes": 19923225,
+      "sha256": "eb3be3dc099fd507ad0c152df8aef42db03fe657234a191ed12f267b7b122f4c",
+      "tier": "current",
+      "note": "RGL NA HL 地图池 5CP"
+    },
+    {
+      "name": "cp_passage_b1a",
+      "file": "maps/cp_passage_b1a.bsp",
+      "mode": "5cp",
+      "bytes": 23581558,
+      "sha256": "889774e0f06479dbc2eab08937941bdf0318105222e0ff710a779f9143c8b677",
+      "tier": "current",
+      "note": "RGL NA 6s 地图池 5CP"
+    },
+    {
+      "name": "cp_process_f12",
+      "file": "maps/cp_process_f12.bsp",
+      "mode": "5cp",
+      "bytes": 18558778,
+      "sha256": "cebe58a8014d26498b4a7eee49f6ed33372aa115131488d96b2ca8364d2a64f9",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress / AFC 18 常驻 5CP"
+    },
+    {
+      "name": "cp_process_f7",
+      "file": "legacy/cp_process_f7.bsp",
+      "mode": "5cp",
+      "bytes": 18312502,
+      "sha256": "1dbcc06a086446b2e5e98c17372f279e63b8a357787f1acbfeb62eff8b21a455",
+      "tier": "legacy",
+      "note": "AsiaFortress Cup 18 使用的旧版本 5CP（ETF2L/RGL 已用 cp_process_f12）"
+    },
+    {
+      "name": "cp_reckoner",
+      "file": "maps/cp_reckoner.bsp",
+      "mode": "5cp",
+      "bytes": 45759167,
+      "sha256": "e041e1c0df2f822866c486970f1b02e6e708974320367409ebd280a9ced6b0b1",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress 常用 5CP"
+    },
+    {
+      "name": "cp_reckoner_rc6",
+      "file": "legacy/cp_reckoner_rc6.bsp",
+      "mode": "5cp",
+      "bytes": 32477488,
+      "sha256": "e2ee50c308cf26f1a972ccdb2eee3838b7884007bd92bce368c72ff1e3a6663f",
+      "tier": "legacy",
+      "note": "AsiaFortress Cup 18 / RGL 6s 较早赛季使用的旧版本 5CP（现用 cp_reckoner）"
+    },
+    {
+      "name": "cp_snakewater_final1",
+      "file": "maps/cp_snakewater_final1.bsp",
+      "mode": "5cp",
+      "bytes": 59590420,
+      "sha256": "f09d406d2bbe397c8f9df9ca17f11b36b53d40fcf57e3f1532ec9af811b2a1eb",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress / AFC 18 常驻 5CP"
+    },
+    {
+      "name": "cp_steel_f12",
+      "file": "maps/cp_steel_f12.bsp",
+      "mode": "5cp",
+      "bytes": 23930991,
+      "sha256": "18c9ecc23d9392ba393cc433e4e8e4fbaf5368db42fe564344c0b899eae799cf",
+      "tier": "current",
+      "note": "ETF2L HL / RGL HL / ozfortress HL 地图池 5CP"
+    },
+    {
+      "name": "cp_subbase_b3a",
+      "file": "maps/cp_subbase_b3a.bsp",
+      "mode": "5cp",
+      "bytes": 90250981,
+      "sha256": "05753cea2a86fb7017fa6573a67d5051a2b6ecd7a1eb1aa115697e4c7238f7ac",
+      "tier": "current",
+      "note": "RGL NA 6s 地图池 5CP"
+    },
+    {
+      "name": "cp_sultry_b8a",
+      "file": "maps/cp_sultry_b8a.bsp",
+      "mode": "5cp",
+      "bytes": 38394319,
+      "sha256": "49bab2feeb53f102cd79601b38f3cbd9a30b79d19184fcb1baa24ac139aa66b2",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress 常用 5CP"
+    },
+    {
+      "name": "cp_sunshine",
+      "file": "maps/cp_sunshine.bsp",
+      "mode": "5cp",
+      "bytes": 30319857,
+      "sha256": "ca9ad7d01f46112abbc5b02f3d144fad833e6a0ff3bd82a1fff38fa8d3c32474",
+      "tier": "current",
+      "note": "ETF2L 6v6 / RGL 6s / ozfortress / AFC 18 常驻 5CP"
+    },
+    {
+      "name": "cp_villa_b19",
+      "file": "maps/cp_villa_b19.bsp",
+      "mode": "5cp",
+      "bytes": 46777790,
+      "sha256": "c6a6f12967da6f42a77d0b17e28d14e88781dc6417b846d907dd4ef605c6a8cb",
+      "tier": "current",
+      "note": "ETF2L 6v6 地图池 5CP"
+    },
+    {
+      "name": "koth_ashville_final1",
+      "file": "maps/koth_ashville_final1.bsp",
+      "mode": "koth",
+      "bytes": 39970060,
+      "sha256": "89d71f6ce03832a1c1c1ed9f01e2857bb8d044324ab56cdda2ad9095fcffffa9",
+      "tier": "current",
+      "note": "RGL HL / ozfortress HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_ashville_final2",
+      "file": "maps/koth_ashville_final2.bsp",
+      "mode": "koth",
+      "bytes": 34479100,
+      "sha256": "5fa4b396963e5ea4576cf09c76be4294eac287795f9ab1e4141495b5ef37cb20",
+      "tier": "current",
+      "note": "ETF2L HL S37 / RGL HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_bagel_rc10",
+      "file": "maps/koth_bagel_rc10.bsp",
+      "mode": "koth",
+      "bytes": 26345269,
+      "sha256": "a6293d1410a3652772f22fd876d2ceb9e851b802fb107f1827f4dda19fe8372f",
+      "tier": "current",
+      "note": "RGL 6s S17 / ETF2L 6v6 S49 KOTH"
+    },
+    {
+      "name": "koth_bagel_rc11",
+      "file": "maps/koth_bagel_rc11.bsp",
+      "mode": "koth",
+      "bytes": 26370688,
+      "sha256": "f06cfe4b389da5ca152dff0702fb3f4d69b48bfc7b08ed9994e1d057a211720a",
+      "tier": "current",
+      "note": "ETF2L AFS 2025 / RGL 6s KOTH"
+    },
+    {
+      "name": "koth_bagel_rc12",
+      "file": "maps/koth_bagel_rc12.bsp",
+      "mode": "koth",
+      "bytes": 26486963,
+      "sha256": "c991a61edb0346e57ad4bfd256693322afb6a522d8005492418b12c094f1d680",
+      "tier": "current",
+      "note": "ozfortress S47 / ETF2L 6v6 S52 KOTH"
+    },
+    {
+      "name": "koth_bagel_rc13",
+      "file": "maps/koth_bagel_rc13.bsp",
+      "mode": "koth",
+      "bytes": 26509635,
+      "sha256": "68d8da41dc746c06b379be54075f085813e0a733119a698ba6e3f0f8605b0245",
+      "tier": "current",
+      "note": "ETF2L 6v6 S53 / RGL 6s 常驻 KOTH"
+    },
+    {
+      "name": "koth_cascade_rc1a",
+      "file": "maps/koth_cascade_rc1a.bsp",
+      "mode": "koth",
+      "bytes": 20883803,
+      "sha256": "20abfe8aa723db5ea00c993d2eddf4cfdf8beb88009fb06963befc4dfed613cd",
+      "tier": "current",
+      "note": "RGL HL / ozfortress HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_clearcut_b15d",
+      "file": "legacy/koth_clearcut_b15d.bsp",
+      "mode": "koth",
+      "bytes": 19277592,
+      "sha256": "21ee43ccf6f68aa9f39b1482e4ae8ec8ae1c7a85a4dd4af7e721d8e0a2788523",
+      "tier": "legacy",
+      "note": "AsiaFortress Cup 18 使用的旧版本 KOTH（现用 koth_clearcut_b18）"
+    },
+    {
+      "name": "koth_clearcut_b18",
+      "file": "maps/koth_clearcut_b18.bsp",
+      "mode": "koth",
+      "bytes": 36759648,
+      "sha256": "73bdd9cfa5e2350c1a9abe015a45e89120b62f7602556ea9aa754a5bb13a6fb6",
+      "tier": "current",
+      "note": "ozfortress / RGL 6s 常用 KOTH"
+    },
+    {
+      "name": "koth_lakeside_f5",
+      "file": "maps/koth_lakeside_f5.bsp",
+      "mode": "koth",
+      "bytes": 16330985,
+      "sha256": "4c1a98ba7f2a1353d893d47742a7e5907ef681220df0365ccb56aa5cdbb324b8",
+      "tier": "current",
+      "note": "RGL HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_lakeside_final",
+      "file": "legacy/koth_lakeside_final.bsp",
+      "mode": "koth",
+      "bytes": 41123424,
+      "sha256": "1d9a761337c213122ce98e9e1f79bfc3cb7ec550851c8f0237c4db76f50d7fe7",
+      "tier": "legacy",
+      "note": "RGL HL 较早赛季使用的旧版本 KOTH（现用 f5）"
+    },
+    {
+      "name": "koth_product_final",
+      "file": "maps/koth_product_final.bsp",
+      "mode": "koth",
+      "bytes": 18143384,
+      "sha256": "f36ce3d43377cc786821c43e44ccc88ee9549b7cb30d6e793d316134c6b59b03",
+      "tier": "current",
+      "note": "ETF2L / RGL / ozfortress 常驻 KOTH"
+    },
+    {
+      "name": "koth_product_rcx",
+      "file": "legacy/koth_product_rcx.bsp",
+      "mode": "koth",
+      "bytes": 17218901,
+      "sha256": "b2e2891a97c024ebd41d0c43cf95063e72c46e74499883ba845054cca1bd9086",
+      "tier": "legacy",
+      "note": "AsiaFortress Cup 18 使用的旧版本 KOTH（现用 koth_product_final）"
+    },
+    {
+      "name": "koth_proot_b5b",
+      "file": "maps/koth_proot_b5b.bsp",
+      "mode": "koth",
+      "bytes": 22379101,
+      "sha256": "76d9ec3d27b835dd72ab3347fca33ab3f8a3b151be2ac48a557565c38d567326",
+      "tier": "current",
+      "note": "RGL HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_proot_b6c-alt2",
+      "file": "maps/koth_proot_b6c-alt2.bsp",
+      "mode": "koth",
+      "bytes": 24383494,
+      "sha256": "2ed66b5254134f25d1f4380c02431a09f9fad5e7ff6b9711c7978ed499b027b6",
+      "tier": "current",
+      "note": "RGL HL / ozfortress HL 地图池 KOTH"
+    },
+    {
+      "name": "koth_warmtic_f10",
+      "file": "maps/koth_warmtic_f10.bsp",
+      "mode": "koth",
+      "bytes": 18534141,
+      "sha256": "14823ba127a9f05b0fdf60c3952fc425fc96901d49909c91f0d523e5cf7ac515",
+      "tier": "current",
+      "note": "ozfortress HL S13 地图池 KOTH"
+    },
+    {
+      "name": "pl_badwater_pro_v12",
+      "file": "maps/pl_badwater_pro_v12.bsp",
+      "mode": "payload",
+      "bytes": 7592806,
+      "sha256": "22e46e551a6624e593084dd8eaa4e0ddea4237f9f223ec5300c25fef88ecb7a3",
+      "tier": "current",
+      "note": "RGL HL 地图池 Payload"
+    },
+    {
+      "name": "pl_borneo_f2",
+      "file": "maps/pl_borneo_f2.bsp",
+      "mode": "payload",
+      "bytes": 25543427,
+      "sha256": "13ace13d655a5eba3502981f022b9a790432ecc335386b791c49fdfb8b4f4aae",
+      "tier": "current",
+      "note": "ozfortress HL S13 地图池 Payload"
+    },
+    {
+      "name": "pl_eruption_b16c",
+      "file": "maps/pl_eruption_b16c.bsp",
+      "mode": "payload",
+      "bytes": 35947630,
+      "sha256": "2df63ba967375352fdafe0baa20b7136f49ac3b0b6174b45f9a11bcd4a956500",
+      "tier": "current",
+      "note": "RGL HL 地图池 Payload"
+    },
+    {
+      "name": "pl_swiftwater_final1",
+      "file": "maps/pl_swiftwater_final1.bsp",
+      "mode": "payload",
+      "bytes": 24871221,
+      "sha256": "43b69bdc78243baf424a4fd39da19f21ee7a46a8ae31639d44ee457e7d39cd37",
+      "tier": "current",
+      "note": "RGL HL / ozfortress HL 常驻 Payload"
+    },
+    {
+      "name": "pl_upward_f12",
+      "file": "maps/pl_upward_f12.bsp",
+      "mode": "payload",
+      "bytes": 25252306,
+      "sha256": "0d9fe5486023df49f0e6d4da43ac3e777baee87f1c588933dc16750cb7c51677",
+      "tier": "current",
+      "note": "ETF2L HL / RGL HL / ozfortress HL 常驻 Payload"
+    },
+    {
+      "name": "pl_vigil_rc10",
+      "file": "maps/pl_vigil_rc10.bsp",
+      "mode": "payload",
+      "bytes": 30570076,
+      "sha256": "553e43c17911c52a2a83de6a4249504c08b43ead58e2f6f3ea74c6ef08b7fd50",
+      "tier": "current",
+      "note": "ETF2L HL / RGL HL / ozfortress HL 常驻 Payload"
+    }
+  ],
+  "pools": {
+    "etf2l_6v6_afs_2025": [
+      "cp_process_f12",
+      "cp_snakewater_final1",
+      "cp_sunshine",
+      "cp_gullywash_f9",
+      "cp_sultry_b8a",
+      "cp_granary_pro_rc17a3",
+      "koth_product_final",
+      "koth_bagel_rc11",
+      "cp_metalworks_f5",
+      "cp_villa_b19",
+      "cp_reckoner"
+    ],
+    "etf2l_6v6_s52_2026": [
+      "cp_process_f12",
+      "cp_sunshine",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "koth_bagel_rc12",
+      "koth_product_final"
+    ],
+    "etf2l_6v6_s53_2026": [
+      "cp_sunshine",
+      "cp_process_f12",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "cp_granary_pro_rc17a3",
+      "koth_product_final",
+      "koth_bagel_rc13"
+    ],
+    "etf2l_hl_s37_2027": [
+      "pl_vigil_rc10",
+      "cp_steel_f12",
+      "pl_upward_f12",
+      "koth_ashville_final2"
+    ],
+    "rgl_na_6s_s19_2025": [
+      "cp_granary_pro_rc17a3",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "cp_process_f12",
+      "cp_reckoner",
+      "cp_sunshine",
+      "koth_bagel_rc11",
+      "koth_clearcut_b18",
+      "koth_product_final"
+    ],
+    "rgl_na_6s_s20_2026": [
+      "cp_granary_pro_rc17a3",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "cp_passage_a14b",
+      "cp_process_f12",
+      "cp_snakewater_final1",
+      "cp_sultry_b8a",
+      "cp_sunshine",
+      "koth_bagel_rc12",
+      "koth_product_final"
+    ],
+    "rgl_na_6s_s21_2026": [
+      "cp_granary_pro_rc17a3",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "cp_passage_b1a",
+      "cp_process_f12",
+      "cp_snakewater_final1",
+      "cp_subbase_b3a",
+      "cp_sultry_b8a",
+      "cp_sunshine",
+      "koth_bagel_rc13",
+      "koth_product_final"
+    ],
+    "rgl_na_hl_s23_2026": [
+      "cp_steel_f12",
+      "koth_ashville_final1",
+      "koth_product_final",
+      "koth_proot_b5b",
+      "pl_swiftwater_final1",
+      "pl_upward_f12",
+      "pl_vigil_rc10"
+    ],
+    "rgl_na_hl_s24_2026": [
+      "cp_steel_f12",
+      "koth_ashville_final2",
+      "koth_cascade_rc1a",
+      "koth_lakeside_f5",
+      "koth_product_final",
+      "koth_proot_b5b",
+      "pl_badwater_pro_v12",
+      "pl_swiftwater_final1",
+      "pl_upward_f12",
+      "pl_vigil_rc10"
+    ],
+    "rgl_na_hl_s25_2026": [
+      "cp_steel_f12",
+      "koth_ashville_final2",
+      "koth_product_final",
+      "koth_proot_b5b",
+      "pl_eruption_b16",
+      "pl_eruption_b16b",
+      "pl_eruption_b16c",
+      "pl_swiftwater_final1",
+      "pl_upward_f12",
+      "pl_vigil_rc10"
+    ],
+    "ozfortress_s47_2026": [
+      "koth_bagel_rc12",
+      "koth_clearcut_b18",
+      "koth_product_final",
+      "cp_granary_pro_rc17a3",
+      "cp_gullywash_f9",
+      "cp_metalworks_f7",
+      "cp_process_f12",
+      "cp_snakewater_final1",
+      "cp_sunshine"
+    ],
+    "ozfortress_s46_2026": [
+      "koth_bagel_rc12",
+      "koth_clearcut_b18",
+      "koth_product_final",
+      "cp_gullywash_f9",
+      "cp_process_f12",
+      "cp_snakewater_final1",
+      "cp_sultry_b8a",
+      "cp_reckoner",
+      "cp_sunshine"
+    ],
+    "ozfortress_hl_s14_2026": [
+      "pl_swiftwater_final1",
+      "koth_ashville_final1",
+      "pl_vigil_rc10",
+      "koth_product_final",
+      "pl_upward_f12",
+      "koth_proot_b6c-alt2",
+      "koth_cascade_rc1a",
+      "cp_steel_f12"
+    ],
+    "ozfortress_hl_s13_2026": [
+      "pl_vigil_rc10",
+      "koth_product_final",
+      "pl_upward_f12",
+      "koth_warmtic_f10",
+      "pl_swiftwater_final1",
+      "koth_ashville_final1",
+      "cp_steel_f12",
+      "koth_proot_b6c-alt2",
+      "pl_borneo_f2"
+    ],
+    "asiafortress_cup_18_2021": [
+      "cp_process_f7",
+      "cp_gullywash_f3",
+      "cp_snakewater_final1",
+      "cp_sunshine",
+      "cp_reckoner_rc6",
+      "koth_product_rcx",
+      "koth_clearcut_b15d"
+    ]
+  }
+}

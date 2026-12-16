@@ -1,0 +1,22 @@
+# 欧洲 Europe - ETF2L 6v6
+# ETF2L 6v6 Season 53 (Autumn 2026): https://etf2l.org/6v6-season-53-home-page/
+cp_sunshine
+cp_process_f12
+cp_gullywash_f9
+cp_metalworks_f7
+cp_granary_pro_rc17a3
+koth_product_final
+koth_bagel_rc13
+
+# ETF2L 6v6 Season 52 (Summer 2026): https://etf2l.org/etf2l/archives/1019
+koth_bagel_rc12
+
+# ETF2L 6v6 AFS 2025: https://etf2l.org/6v6/
+cp_snakewater_final1
+cp_sultry_b8a
+cp_villa_b19
+cp_reckoner
+koth_bagel_rc11
+cp_metalworks_f5
+
+# 更早赛季出现过: cp_granary_pro_rc8, cp_metalworks_f5, koth_bagel_rc10/rc11
