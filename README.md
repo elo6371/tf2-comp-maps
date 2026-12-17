@@ -1,20 +1,79 @@
-# TF2 Competitive Maps — 6v6 & Highlander（亚洲 / 欧洲 / 北美 / 澳洲）
+# TF2 Competitive Maps — 6v6 & Highlander (Asia / Europe / North America / Australia)
 
-本仓库收集了近年 TF2 竞技社区（6v6 与 Highlander）在**亚洲、欧洲、北美、澳洲**各大赛区常用的比赛地图（`.bsp` 原始地图文件），并附带每张地图的版本、来源、SHA-256 校验与各赛区/赛季的地图池清单。
+[English](#english) | [简体中文](#简体中文)
 
-配合 [tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native) 使用：把 `maps/*.bsp` 复制到 TF2 的 `tf/download/maps/`（或 `tf/maps/`、`tf/custom/<任意名>/maps/`），MapCatalog 会自动索引；同一地图的多个版本（如 `cp_process_f7` 与 `cp_process_f12`）会按版本族匹配并回退。
+---
 
-## One-Click Download Packs / 一键打包下载（推荐）
+## English
 
-Instead of cloning the whole ~882 MB repository, download the pack you need from [Releases (v2026.12)](https://github.com/elo6371/tf2-comp-maps/releases/tag/v2026.12) and extract the `.bsp` files directly into `Team Fortress 2/tf/download/maps/` (auto-indexed by [tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native)):
+A curated archive of competitive Team Fortress 2 maps (`.bsp`) used across **6v6 (6s)** and **Highlander (HL)** leagues in **Asia, Europe, North America, and Australia**, complete with version metadata, SHA-256 checksums, and per-league seasonal map pools.
 
-| Pack / 压缩包 | Maps / 数量 | Size / 大小 | Direct Download / 直链 |
+Built as a companion map archive for **[tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native)**: extract the `.bsp` files into your TF2 `tf/download/maps/` folder (or `tf/maps/`, `tf/custom/<any>/maps/`). The player's `MapCatalog` indexes them automatically and resolves version-family fallbacks (e.g. `cp_process_f7` ↔ `cp_process_f12`).
+
+### One-Click Download Packs (Recommended)
+
+Instead of cloning the full ~1.1 GB repository, grab only the pack you need from **[Releases (v2026.12)](https://github.com/elo6371/tf2-comp-maps/releases/tag/v2026.12)** and extract the `.bsp` files directly into `Team Fortress 2/tf/download/maps/`:
+
+| Pack | Maps | Size | Direct Download |
 |---|---:|---:|---|
 | **6v6 Current Pool** (`tf2-comp-maps-6s.zip`) | 17 | ~433 MB | [Download 6s Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-6s.zip) |
 | **Highlander Current Pool** (`tf2-comp-maps-hl.zip`) | 16 | ~367 MB | [Download HL Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-hl.zip) |
 | **Legacy / Older Seasons** (`tf2-comp-maps-legacy.zip`) | 8 | ~150 MB | [Download Legacy Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-legacy.zip) |
 
-## 目录结构
+### Repository Layout
+
+```
+maps/                 # 32 current competitive maps (active / recent league seasons)
+legacy/               # 8 older map versions (AsiaFortress Cup 18 & older seasons, kept for old demos)
+pools/                # Text map pool lists organized by region and format
+manifest.json         # Version, gamemode, byte size, SHA-256, notes, and seasonal pools
+download-maps.ps1     # Windows downloader / verifier (pulls from dl.serveme.tf / fastdl.serveme.tf)
+verify-maps.ps1       # Verifies local BSP byte sizes and SHA-256 against manifest.json
+```
+
+### League Coverage & Stats
+
+- **40 BSP maps total** (32 current in `maps/` + 8 legacy in `legacy/`), **1,122.1 MB** total (897.3 MB current + 224.7 MB legacy).
+- **Europe (ETF2L)**: 6v6 Seasons 52–53 & AFS 2025, Highlander Season 37.
+- **North America (RGL)**: NA Sixes Seasons 19–21, NA Highlander Seasons 23–25.
+- **Australia (ozfortress)**: Sixes Seasons 46–47, Highlander Seasons 13–14.
+- **Asia (AsiaFortress / APAC)**: AsiaFortress Cup 18 legacy versions + current ozfortress/RGL versions widely played across APAC.
+
+### Download & Integrity Verification (Windows)
+
+Source FastDL: `https://dl.serveme.tf/maps/<name>.bsp` (fallback: `https://fastdl.serveme.tf/maps/<name>.bsp`).
+
+```powershell
+# Verify all local BSP files (byte size + SHA-256 against manifest.json)
+powershell -ExecutionPolicy Bypass -File .\verify-maps.ps1
+
+# Re-download any missing or corrupted maps into maps/ and legacy/
+powershell -ExecutionPolicy Bypass -File .\download-maps.ps1
+```
+
+### License
+
+All `.bsp` files are community-created TF2 maps whose copyrights belong to their respective authors. This repository serves solely as an archive and convenient mirror for competitive demo review.
+
+---
+
+## 简体中文
+
+本仓库收集了近年 TF2 竞技社区（6v6 与 Highlander）在**亚洲、欧洲、北美、澳洲**各大赛区常用的比赛地图（`.bsp` 原始地图文件），并附带每张地图的版本、来源、SHA-256 校验与各赛区/赛季的地图池清单。
+
+配合 [tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native) 使用：把 `maps/*.bsp` 复制到 TF2 的 `tf/download/maps/`（或 `tf/maps/`、`tf/custom/<任意名>/maps/`），`MapCatalog` 会自动索引；同一地图的多个版本（如 `cp_process_f7` 与 `cp_process_f12`）会按版本族匹配并回退。
+
+### 一键打包下载（推荐）
+
+无需克隆整个仓库，直接前往 [Releases (v2026.12)](https://github.com/elo6371/tf2-comp-maps/releases/tag/v2026.12) 按需下载压缩包，将里面的 `.bsp` 文件解压到 `Team Fortress 2/tf/download/maps/` 即可：
+
+| 压缩包 | 数量 | 大小 | 直链 |
+|---|---:|---:|---|
+| **6v6 现行地图包**（`tf2-comp-maps-6s.zip`） | 17 | ~433 MB | [下载 6s 地图包](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-6s.zip) |
+| **Highlander 现行地图包**（`tf2-comp-maps-hl.zip`） | 16 | ~367 MB | [下载 HL 地图包](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-hl.zip) |
+| **旧赛季兼容包**（`tf2-comp-maps-legacy.zip`） | 8 | ~150 MB | [下载旧版地图包](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-legacy.zip) |
+
+### 目录结构
 
 ```
 maps/                 # 32 张现行版本地图（各赛区当前 / 近年赛季使用）
@@ -25,7 +84,7 @@ download-maps.ps1     # Windows 下载 / 校验脚本（从 dl.serveme.tf / fast
 verify-maps.ps1       # 按 manifest.json 校验本地 BSP 的字节数与 SHA-256
 ```
 
-## 现行版本地图（`maps/`）
+### 现行版本地图（`maps/`）
 
 | 地图 | 模式 | 大小 | 常见赛区 / 说明 |
 |---|---|---|---|
@@ -62,7 +121,7 @@ verify-maps.ps1       # 按 manifest.json 校验本地 BSP 的字节数与 SHA-2
 | `pl_upward_f12` | PAYLOAD | 24.1 MB | ETF2L HL / RGL HL / ozfortress HL 常驻 Payload |
 | `pl_vigil_rc10` | PAYLOAD | 29.2 MB | ETF2L HL / RGL HL / ozfortress HL 常驻 Payload |
 
-## 旧版本地图（`legacy/`）
+### 旧版本地图（`legacy/`）
 
 | 地图 | 模式 | 大小 | 说明 |
 |---|---|---|---|
@@ -75,16 +134,16 @@ verify-maps.ps1       # 按 manifest.json 校验本地 BSP 的字节数与 SHA-2
 | `koth_lakeside_final` | KOTH | 39.2 MB | RGL HL 较早赛季使用的旧版本 KOTH（现用 f5） |
 | `koth_product_rcx` | KOTH | 16.4 MB | AsiaFortress Cup 18 使用的旧版本 KOTH（现用 koth_product_final） |
 
-## 各赛区地图池（来源与时间）
+### 各赛区地图池（来源与时间）
 
-### 欧洲 — ETF2L
+#### 欧洲 — ETF2L
 
 - **6v6 Season 53 (Autumn 2026)** — <https://etf2l.org/6v6-season-53-home-page/>：`cp_sunshine`, `cp_process_f12`, `cp_gullywash_f9`, `cp_metalworks_f7`, `cp_granary_pro_rc17a3`, `koth_product_final`, `koth_bagel_rc13`
 - **6v6 Season 52 (Summer 2026)** — <https://etf2l.org/etf2l/archives/1019>：`cp_process_f12`, `cp_sunshine`, `cp_gullywash_f9`, `cp_metalworks_f7`, `koth_bagel_rc12`, `koth_product_final`
 - **6v6 AFS 2025** — <https://etf2l.org/6v6/>：`cp_process_f12`, `cp_snakewater_final1`, `cp_sunshine`, `cp_gullywash_f9`, `cp_sultry_b8a`, `cp_granary_pro_rc17a3`, `koth_product_final`, `koth_bagel_rc11`, `cp_metalworks_f5`, `cp_villa_b19`, `cp_reckoner`
 - **Highlander Season 37 (Winter 2027)** — <https://etf2l.org/highlander-season-37-home-page/>：`pl_vigil_rc10`, `cp_steel_f12`, `pl_upward_f12`, `koth_ashville_final2`（另有 3 张 TBD）
 
-### 北美 — RGL
+#### 北美 — RGL
 
 - **NA Sixes Season 21 (2026)** — <https://rglgg-api.fly.dev/v0/seasons/199>：`cp_granary_pro_rc17a3`, `cp_gullywash_f9`, `cp_metalworks_f7`, `cp_passage_b1a`, `cp_process_f12`, `cp_snakewater_final1`, `cp_subbase_b3a`, `cp_sultry_b8a`, `cp_sunshine`, `koth_bagel_rc13`, `koth_product_final`
 - **NA Sixes Season 20 (2026)** — <https://rglgg-api.fly.dev/v0/seasons/192>：`cp_granary_pro_rc17a3`, `cp_gullywash_f9`, `cp_metalworks_f7`, `cp_passage_a14b`, `cp_process_f12`, `cp_snakewater_final1`, `cp_sultry_b8a`, `cp_sunshine`, `koth_bagel_rc12`, `koth_product_final`
@@ -93,7 +152,7 @@ verify-maps.ps1       # 按 manifest.json 校验本地 BSP 的字节数与 SHA-2
 - **NA Highlander Season 24 (2026)** — <https://rglgg-api.fly.dev/v0/seasons/193>：`cp_steel_f12`, `koth_ashville_final2`, `koth_cascade_rc1a`, `koth_lakeside_f5`, `koth_product_final`, `koth_proot_b5b`, `pl_badwater_pro_v12`, `pl_swiftwater_final1`, `pl_upward_f12`, `pl_vigil_rc10`
 - **NA Highlander Season 23 (2026)** — <https://rglgg-api.fly.dev/v0/seasons/183>：`cp_steel_f12`, `koth_ashville_final1`, `koth_product_final`, `koth_proot_b5b`, `pl_swiftwater_final1`, `pl_upward_f12`, `pl_vigil_rc10`
 
-### 澳洲 — ozfortress
+#### 澳洲 — ozfortress
 
 - **Sixes Season 47 (2026)** — <https://ozfortress.com/leagues/95>：`koth_bagel_rc12`, `koth_clearcut_b18`, `koth_product_final`, `cp_granary_pro_rc17a3`, `cp_gullywash_f9`, `cp_metalworks_f7`, `cp_process_f12`, `cp_snakewater_final1`, `cp_sunshine`
 - **Sixes Season 46 (2026)** — <https://ozfortress.com/leagues/93>：`cp_process_f12`, `cp_snakewater_final1`, `cp_sunshine`, `cp_gullywash_f9`, `cp_sultry_b8a`, `cp_reckoner`, `koth_product_final`, `koth_bagel_rc12`, `koth_clearcut_b18`
@@ -101,12 +160,12 @@ verify-maps.ps1       # 按 manifest.json 校验本地 BSP 的字节数与 SHA-2
 - **Highlander Season 13 (2026)** — <https://ozfortress.com/leagues/92>：`pl_vigil_rc10`, `pl_upward_f12`, `pl_swiftwater_final1`, `pl_borneo_f2`, `cp_steel_f12`, `koth_product_final`, `koth_ashville_final1`, `koth_proot_b6c-alt2`, `koth_warmtic_f10`
 - 历史地图池：<https://docs.ozfortress.com/info/map_history>
 
-### 亚洲 — AsiaFortress
+#### 亚洲 — AsiaFortress
 
 - **AsiaFortress Cup 18 (2021，最近一届)** — <https://asiafortress.com/index.php?/forums/topic/5903-asiafortress-cup-18-key-dates-and-map-pool/>：`cp_process_f7`, `cp_gullywash_f3`, `cp_snakewater_final1`, `cp_sunshine`, `cp_reckoner_rc6`, `koth_product_rcx`, `koth_clearcut_b15d`
 - AsiaFortress 官网近年无新赛季（新闻停留在 2021 年 Cup 18）。亚洲 / 亚太社区目前普遍沿用 ozfortress 与 RGL 的现行版本（如 `cp_process_f12`, `cp_gullywash_f9`, `koth_product_final`, `koth_clearcut_b18`），因此这些现行地图也在 `maps/` 中一并提供。
 
-## 下载与校验
+### 下载与校验
 
 地图下载源：`https://dl.serveme.tf/maps/<name>.bsp`（备用 `https://fastdl.serveme.tf/maps/<name>.bsp`），与各联赛服务器 FastDL 一致。
 
@@ -118,13 +177,13 @@ powershell -ExecutionPolicy Bypass -File .\verify-maps.ps1
 powershell -ExecutionPolicy Bypass -File .\download-maps.ps1
 ```
 
-## 统计
+### 统计
 
 - 地图文件：40 个（现行 32 + 旧版 8）
 - 总大小：1122.1 MB（现行 897.3 MB + 旧版 224.7 MB）
 - 地图池覆盖：ETF2L 6v6 S52/S53 & AFS 2025、ETF2L HL S37、RGL NA 6s S19–S21、RGL NA HL S23–S25、ozfortress 6s S46/S47、ozfortress HL S13/S14、AsiaFortress Cup 18
 - 生成日期：2026-12-16
 
-## 许可
+### 许可
 
 地图为各自作者 / 社区创作的 TF2 社区地图（`.bsp`），版权归原作者所有；本仓库仅作地图归档与下载便利之用。
