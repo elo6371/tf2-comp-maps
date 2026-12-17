@@ -4,6 +4,16 @@
 
 配合 [tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native) 使用：把 `maps/*.bsp` 复制到 TF2 的 `tf/download/maps/`（或 `tf/maps/`、`tf/custom/<任意名>/maps/`），MapCatalog 会自动索引；同一地图的多个版本（如 `cp_process_f7` 与 `cp_process_f12`）会按版本族匹配并回退。
 
+## One-Click Download Packs / 一键打包下载（推荐）
+
+Instead of cloning the whole ~882 MB repository, download the pack you need from [Releases (v2026.12)](https://github.com/elo6371/tf2-comp-maps/releases/tag/v2026.12) and extract the `.bsp` files directly into `Team Fortress 2/tf/download/maps/` (auto-indexed by [tf2-demo-player-native](https://github.com/elo6371/tf2-demo-player-native)):
+
+| Pack / 压缩包 | Maps / 数量 | Size / 大小 | Direct Download / 直链 |
+|---|---:|---:|---|
+| **6v6 Current Pool** (`tf2-comp-maps-6s.zip`) | 17 | ~433 MB | [Download 6s Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-6s.zip) |
+| **Highlander Current Pool** (`tf2-comp-maps-hl.zip`) | 16 | ~367 MB | [Download HL Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-hl.zip) |
+| **Legacy / Older Seasons** (`tf2-comp-maps-legacy.zip`) | 8 | ~150 MB | [Download Legacy Pack](https://github.com/elo6371/tf2-comp-maps/releases/download/v2026.12/tf2-comp-maps-legacy.zip) |
+
 ## 目录结构
 
 ```
